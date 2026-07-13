@@ -1,4 +1,4 @@
-# Lab 06 — Retrieval-Augmented Generation (RAG)
+# Lab 06 - Retrieval-Augmented Generation (RAG)
 
 ![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1.2-green?logo=chainlink&logoColor=white)
